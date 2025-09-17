@@ -58,7 +58,3 @@ An AI-powered tool to help you prepare for job interviews by generating tailored
 3. Each answer is evaluated based on relevance, completeness, and alignment with the job requirements
 4. You receive immediate feedback on each answer, including strengths, areas for improvement, and a suggested better answer
 5. After completing all questions, you get a comprehensive assessment of your interview performance
-
-## License
-
-MIT
